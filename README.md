@@ -1,6 +1,7 @@
 # Hey, I'm Stephen Simmons 👋
 
-> Data professional | UMGC BS Data Science student | Building in public
+Data Analytics | Business Intelligence | Data Engineering
+Building data solutions with SQL, Python, Power BI and the modern data stack, backed by extensive finance and consulting experience.
 
 ---
 
